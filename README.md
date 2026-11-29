@@ -18,3 +18,4 @@ NAWA가 운영하는 서비스(라클, 게임들)로 연결하는 대표 페이�
 
 - 라클 소개 페이지: `nawa-pages` → https://lacle.nawa.io.kr
 - 투회말 구아웃: `robot-baseball` → https://nineouts.nawa.io.kr (Cloudflare Pages)
+- 밸루가: `dev1/beluga` → https://beluga.nawa.io.kr (Cloudflare Pages)

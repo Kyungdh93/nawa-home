@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NAWA — 일상을 기록하고, 함께 즐기는 서비스</title>
-  <meta name="description" content="NAWA는 커리어 기록 앱 라클과 브라우저 게임 투회말 구아웃을 만들고 운영합니다.">
+  <meta name="description" content="NAWA는 커리어 기록 앱 라클, 브라우저 게임 투회말 구아웃, 밸런스 게임 커뮤니티 밸루가를 만들고 운영합니다.">
   <meta property="og:title" content="NAWA">
-  <meta property="og:description" content="커리어 기록 앱 라클, 로봇 야구 구단 운영 게임 투회말 구아웃을 만드는 NAWA입니다.">
+  <meta property="og:description" content="커리어 기록 앱 라클, 로봇 야구 구단 운영 게임 투회말 구아웃, 밸런스 게임 밸루가를 만드는 NAWA입니다.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nawa.io.kr/">
   <meta property="og:image" content="https://nawa.io.kr/assets/img/nineouts-shot.jpg">
@@ -23,7 +23,7 @@
         "name": "NAWA",
         "url": "https://nawa.io.kr/",
         "logo": "https://nawa.io.kr/assets/img/favicon.png",
-        "description": "커리어 기록 앱 라클과 브라우저 게임 투회말 구아웃을 만들고 운영하는 팀",
+        "description": "커리어 기록 앱 라클, 브라우저 게임 투회말 구아웃, 밸런스 게임 커뮤니티 밸루가를 만들고 운영하는 팀",
         "email": "nawa202611@gmail.com"
       },
       {
@@ -45,6 +45,10 @@
           {
             "@type": "ListItem", "position": 2,
             "item": { "@type": "VideoGame", "@id": "https://nineouts.nawa.io.kr/#game", "name": "투회말 구아웃", "alternateName": "Nine Outs", "url": "https://nineouts.nawa.io.kr/", "gamePlatform": "Web browser", "genre": "야구 구단 경영 시뮬레이션", "isAccessibleForFree": true, "publisher": { "@id": "https://nawa.io.kr/#org" } }
+          },
+          {
+            "@type": "ListItem", "position": 3,
+            "item": { "@type": "WebApplication", "@id": "https://beluga.nawa.io.kr/#app", "name": "밸루가", "alternateName": "Beluga", "url": "https://beluga.nawa.io.kr/", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Web browser, iOS", "description": "둘 중 하나만 고르는 밸런스 게임 질문에 투표하고 댓글로 이야기하는 커뮤니티", "isAccessibleForFree": true, "publisher": { "@id": "https://nawa.io.kr/#org" } }
           }
         ]
       }
@@ -126,6 +130,28 @@
               </div>
             </div>
           </article>
+
+          <article class="card">
+            <a class="shot" href="https://beluga.nawa.io.kr/"><img src="assets/img/beluga-shot.jpg" alt="밸루가 홈 화면의 밸런스 질문 카드" style="object-position: center 0%" width="437" height="900" loading="lazy"></a>
+            <div class="card-body">
+              <div class="card-head">
+                <img class="app-icon" src="assets/img/beluga-icon.png" alt="" width="56" height="56">
+                <div>
+                  <h3>밸루가 <small>Beluga</small></h3>
+                  <p class="tag"><span class="badge live">웹에서 바로</span> 둘 중 하나, 밸런스 게임 커뮤니티</p>
+                </div>
+              </div>
+              <p>짜장면 vs 짬뽕, 평생 여름 vs 평생 겨울. 둘 중 하나만 고르면 다른 사람들의 선택이 바로 보입니다. 매일 새로운 공식 질문이 올라오고, 직접 질문을 올리거나 댓글로 왜 그걸 골랐는지 이야기할 수 있습니다. iOS 앱도 준비하고 있습니다.</p>
+              <ul class="points">
+                <li>로그인 없이 바로 투표, 결과 비율 즉시 확인</li>
+                <li>매일 올라오는 공식 질문과 10가지 카테고리</li>
+                <li>결과 카드 공유, 신고·차단으로 지키는 커뮤니티</li>
+              </ul>
+              <div class="actions">
+                <a class="btn primary" href="https://beluga.nawa.io.kr/">바로 해보기</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -149,7 +175,7 @@
         <p>서비스 이용, 제휴, 오류 제보는 이메일로 보내 주세요.</p>
         <ul class="contact-list">
           <li><b>NAWA · 라클</b> <a href="mailto:nawa202611@gmail.com">nawa202611@gmail.com</a></li>
-          <li><b>투회말 구아웃</b> <a href="mailto:nawa2611@naver.com">nawa2611@naver.com</a></li>
+          <li><b>투회말 구아웃 · 밸루가</b> <a href="mailto:nawa2611@naver.com">nawa2611@naver.com</a></li>
         </ul>
       </div>
     </section>
@@ -161,6 +187,7 @@
         <a href="privacy.html">개인정보처리방침</a>
         <a href="https://lacle.nawa.io.kr/">라클</a>
         <a href="https://nineouts.nawa.io.kr/">투회말 구아웃</a>
+        <a href="https://beluga.nawa.io.kr/">밸루가</a>
       </nav>
       <p>© 2026 NAWA. All rights reserved.</p>
     </div>
