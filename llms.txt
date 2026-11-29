@@ -1,0 +1,11 @@
+# NAWA
+
+> NAWA는 커리어 기록 앱 라클(Lacle)과 브라우저 로봇 야구 구단 경영 게임 투회말 구아웃(Nine Outs)을 만들고 운영하는 작은 팀이다. 회원가입 없이 바로 시작할 수 있고, 이용자의 데이터는 이용자가 관리하는 서비스를 지향한다.
+
+## 서비스
+- [라클 (Lacle)](https://lacle.nawa.io.kr/): 하루 1분 기록을 AI가 근거 있는 강점 프로필로 정리해 주는 커리어 기록 앱 (출시 준비 중). 자세한 안내: https://lacle.nawa.io.kr/llms.txt
+- [투회말 구아웃 (Nine Outs)](https://nineouts.nawa.io.kr/): 태양계 가상 로봇 야구 리그에서 구단을 운영하는 무료 웹 야구 매니지먼트 게임 (웹에서 플레이 가능). 자세한 안내: https://nineouts.nawa.io.kr/llms.txt
+
+## 기타
+- [개인정보처리방침](https://nawa.io.kr/privacy.html): NAWA 홈페이지의 개인정보처리방침
+- 문의: nawa202611@gmail.com
