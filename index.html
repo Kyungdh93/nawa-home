@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NAWA — 일상을 기록하고, 함께 즐기는 서비스</title>
-  <meta name="description" content="NAWA는 커리어 기록 앱 라클, 브라우저 게임 투회말 구아웃, 밸런스 게임 커뮤니티 밸루가를 만들고 운영합니다.">
+  <meta name="description" content="NAWA는 커리어 기록 앱 라클, 브라우저 게임 투회말 구아웃, 밸런스 게임 커뮤니티 밸루가, 겨울 스포츠 게임 AURORA를 만들고 운영합니다.">
   <meta property="og:title" content="NAWA">
-  <meta property="og:description" content="커리어 기록 앱 라클, 로봇 야구 구단 운영 게임 투회말 구아웃, 밸런스 게임 밸루가를 만드는 NAWA입니다.">
+  <meta property="og:description" content="커리어 기록 앱 라클, 로봇 야구 구단 운영 게임 투회말 구아웃, 밸런스 게임 밸루가, 겨울 스포츠 게임 AURORA를 만드는 NAWA입니다.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nawa.io.kr/">
   <meta property="og:image" content="https://nawa.io.kr/assets/img/nineouts-shot.jpg">
@@ -24,7 +24,7 @@
         "name": "NAWA",
         "url": "https://nawa.io.kr/",
         "logo": "https://nawa.io.kr/assets/img/favicon.png",
-        "description": "커리어 기록 앱 라클, 브라우저 게임 투회말 구아웃, 밸런스 게임 커뮤니티 밸루가를 만들고 운영하는 팀",
+        "description": "커리어 기록 앱 라클, 브라우저 게임 투회말 구아웃, 밸런스 게임 커뮤니티 밸루가, 겨울 스포츠 게임 AURORA를 만들고 운영하는 팀",
         "email": "nawa202611@gmail.com"
       },
       {
@@ -50,6 +50,10 @@
           {
             "@type": "ListItem", "position": 3,
             "item": { "@type": "WebApplication", "@id": "https://beluga.nawa.io.kr/#app", "name": "밸루가", "alternateName": "Beluga", "url": "https://beluga.nawa.io.kr/", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Web browser, iOS", "description": "둘 중 하나만 고르는 밸런스 게임 질문에 투표하고 댓글로 이야기하는 커뮤니티", "isAccessibleForFree": true, "publisher": { "@id": "https://nawa.io.kr/#org" } }
+          },
+          {
+            "@type": "ListItem", "position": 4,
+            "item": { "@type": ["VideoGame", "MobileApplication"], "@id": "https://nawa.io.kr/#aurora", "name": "AURORA: 겨울 스포츠 대회", "alternateName": "AURORA: Winter Sports Games", "url": "https://nawa.io.kr/#aurora", "image": "https://nawa.io.kr/assets/img/aurora-icon.png", "operatingSystem": "iOS, iPadOS", "applicationCategory": "GameApplication", "genre": "겨울 스포츠", "inLanguage": ["ko", "en"], "description": "쇼트트랙·컬링·아이스하키·스키점프 등 겨울 스포츠 10종목 25개 세부 경기를 즐기는 iPhone·iPad 게임 (출시 준비 중)", "isAccessibleForFree": true, "publisher": { "@id": "https://nawa.io.kr/#org" } }
           }
         ]
       }
@@ -153,6 +157,28 @@
               </div>
             </div>
           </article>
+
+          <article class="card" id="aurora">
+            <div class="shot"><img src="assets/img/aurora-shot.jpg" alt="AURORA 첫 화면: 빙상 경기장과 마스코트 펭글" style="object-position: center" width="1200" height="750" loading="lazy"></div>
+            <div class="card-body">
+              <div class="card-head">
+                <img class="app-icon" src="assets/img/aurora-icon.png" alt="" width="56" height="56">
+                <div>
+                  <h3>AURORA <small>겨울 스포츠 대회</small></h3>
+                  <p class="tag"><span class="badge soon">출시 준비 중</span> iPhone · iPad 겨울 스포츠 게임</p>
+                </div>
+              </div>
+              <p>쇼트트랙, 컬링, 아이스하키, 스키점프, 봅슬레이까지 겨울 스포츠 10종목 25개 세부 경기를 간단한 터치로 즐깁니다. 내 나라를 골라 대회에 나가 메달을 모으고, 캐스터와 해설위원의 중계를 들으며 금메달에 도전하세요.</p>
+              <ul class="points">
+                <li>18개 나라가 메달을 겨루는 대회 모드와 종목별 연습</li>
+                <li>같은 Wi-Fi 친구와 함께하기, 컬링·하키 협동 모드</li>
+                <li>한국어·영어 화면과 AI 음성 중계, 가입 없이 무료</li>
+              </ul>
+              <div class="actions">
+                <a class="btn" href="aurora/privacy.html">개인정보처리방침</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -176,7 +202,7 @@
         <p>서비스 이용, 제휴, 오류 제보는 이메일로 보내 주세요.</p>
         <ul class="contact-list">
           <li><b>NAWA · 라클</b> <a href="mailto:nawa202611@gmail.com">nawa202611@gmail.com</a></li>
-          <li><b>투회말 구아웃 · 밸루가</b> <a href="mailto:nawa2611@naver.com">nawa2611@naver.com</a></li>
+          <li><b>투회말 구아웃 · 밸루가 · AURORA</b> <a href="mailto:nawa2611@naver.com">nawa2611@naver.com</a></li>
         </ul>
       </div>
     </section>
@@ -189,6 +215,7 @@
         <a href="https://lacle.nawa.io.kr/">라클</a>
         <a href="https://nineouts.nawa.io.kr/">투회말 구아웃</a>
         <a href="https://beluga.nawa.io.kr/">밸루가</a>
+        <a href="#aurora">AURORA</a>
       </nav>
       <p>© 2026 NAWA. All rights reserved.</p>
     </div>
